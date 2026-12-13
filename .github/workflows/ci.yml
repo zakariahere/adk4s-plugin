@@ -43,7 +43,8 @@ jobs:
       - uses: sbt/setup-sbt@v1
       - name: Publish adk4s locally (it is not on Maven Central yet)
         working-directory: adk4s
-        run: sbt -batch +publishLocal
+        # Until the first Maven Central release, publish under the version the builds expect.
+        run: sbt -batch 'set ThisBuild / version := "0.1.0-SNAPSHOT"' +publishLocal
       - name: verify/ (every snippet the skills quote, on Scala 3 and 2.13)
         working-directory: verify
         run: sbt -batch +test

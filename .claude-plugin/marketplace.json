@@ -1,0 +1,13 @@
+{
+  "name": "adk4s-plugin",
+  "owner": { "name": "Zakaria Bouazza", "url": "https://github.com/zakariahere" },
+  "description": "Claude Code plugin for building AI agents in Scala with adk4s, a port of Google's Agent Development Kit to Cats Effect and fs2. Unofficial; not affiliated with Google.",
+  "plugins": [
+    {
+      "name": "adk4s",
+      "source": "./plugins/adk4s",
+      "description": "adk4s API skill, agent scaffolder, reviewer agent, guard hooks and evals for Scala AI agents.",
+      "category": "development"
+    }
+  ]
+}

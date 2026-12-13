@@ -1,0 +1,10 @@
+{
+  "name": "adk4s",
+  "version": "0.1.0",
+  "description": "Build AI agents in Scala with adk4s, Google's Agent Development Kit on Cats Effect and fs2: an API skill with compiled examples, an end-to-end agent scaffolder, a code reviewer agent, guard hooks and evals. Unofficial; not affiliated with Google.",
+  "author": { "name": "Zakaria Bouazza", "url": "https://github.com/zakariahere" },
+  "homepage": "https://github.com/zakariahere/adk4s-plugin",
+  "repository": "https://github.com/zakariahere/adk4s-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["scala", "adk", "ai-agents", "adk4s", "cats-effect", "fs2", "llm", "mcp", "opentelemetry"]
+}
